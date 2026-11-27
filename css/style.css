@@ -1,0 +1,44 @@
+body {
+    background-color: #f3f6fb;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #243b64;
+    font-weight: bold;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+}
+
+.card h3 {
+    color: #243b64;
+    font-weight: bold;
+}
+
+.form-control {
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.form-control:focus {
+    border-color: #55a4cc;
+    box-shadow: 0 0 5px rgba(176, 85, 204, 0.3);
+}
+
+.btn {
+    border-radius: 8px;
+    padding: 10px;
+    font-weight: bold;
+}
+
+#errorBox {
+    font-weight: bold;
+}
+
+#studentsBox,
+#reportBox {
+    line-height: 2;
+}
